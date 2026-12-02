@@ -27,4 +27,4 @@ tesseract-rs -l eng+tur --psm 6 -o hocr scanned.png
   use-system-tesseract`, so it links against the Homebrew `tesseract`
   formula instead of compiling the bundled Tesseract/Leptonica sources.
 - To install the library crate instead, add it to your `Cargo.toml`:
-  `tesseract-rs = "0.4"` (or `cargo install tesseract-rs-cli` for the CLI).
+  `tesseract-rs = "0.6"` (or `cargo install tesseract-rs-cli` for the CLI).

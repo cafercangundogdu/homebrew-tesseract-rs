@@ -1,8 +1,8 @@
 class TesseractRs < Formula
   desc "Command-line OCR tool built on tesseract-rs Rust bindings"
   homepage "https://github.com/cafercangundogdu/tesseract-rs"
-  url "https://static.crates.io/crates/tesseract-rs-cli/tesseract-rs-cli-0.1.0.crate"
-  sha256 "684985cd132d09a31d9ec8bbd19dea5d1a886fdc367b20c3eea8e2afa851438b"
+  url "https://static.crates.io/crates/tesseract-rs-cli/tesseract-rs-cli-0.2.0.crate"
+  sha256 "fee1425cfb9ec054d1ab2623f5c66dae4c38e64fef8b4b937c3d411afdc09892"
   license "MIT"
 
   depends_on "pkg-config" => :build
